@@ -1,6 +1,6 @@
 class Hello
 {
-public static String greet(String name)
+ public static String greet(String name)
 {
 return "Heloo"+ " "+ name ;
 }
